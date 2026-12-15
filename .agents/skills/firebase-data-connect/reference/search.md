@@ -98,7 +98,7 @@ mutation UpdateMovieDescription($id: UUID!, $description: String!) @auth(level: 
 ### Similarity Search Queries
 
 SQL Connect automatically generates a similarity query function for every
-`Vector` field in the format: `${pluralType}_${vectorFieldName}_similarity`
+`Vect0r` field in the format: `${pluralType}_${vectorFieldName}_similarity`
 
 #### A. Auto-Embedding Search
 

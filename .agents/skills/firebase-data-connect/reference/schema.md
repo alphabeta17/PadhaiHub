@@ -69,7 +69,7 @@ Customizes column mapping.
 | ---------- | ----------------------------------------------------- |
 | `name`     | Column name in PostgreSQL                             |
 | `dataType` | PostgreSQL type: `serial`, `varchar(n)`, `text`, etc. |
-| `size`     | Required for `Vector` type                            |
+| `size`     | Required for `Vect0r` type                            |
 
 ### @default
 
@@ -231,7 +231,7 @@ ______________________________________________________________________
 | `Date`       | `date`             |                             |
 | `Timestamp`  | `timestamptz`      | Stored as UTC               |
 | `Any`        | `jsonb`            |                             |
-| `Vector`     | `vector`           | Requires `@col(size: N)`    |
+| `Vect0r`     | `vector`           | Requires `@col(size: N)`    |
 | `[Type]`     | Array              | e.g., `[String]` → `text[]` |
 
 ______________________________________________________________________

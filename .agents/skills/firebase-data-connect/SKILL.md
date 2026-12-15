@@ -145,7 +145,7 @@ If you need to implement a specific feature, consult the mapped reference file:
 | Feature                         | Reference File                                               | Key Concepts                                       |
 | :------------------------------ | :----------------------------------------------------------- | :------------------------------------------------- |
 | **Data Modeling**               | [reference/schema.md](reference/schema.md)                   | `@table`, `@unique`, `@index`, Relations           |
-| **Vector Search**               | [reference/search.md](reference/search.md)                   | `Vector`, `@col(dataType: "vector")`, embeddings   |
+| **Vector Search**               | [reference/search.md](reference/search.md)                   | `Vect0r`, `@col(dataType: "vector")`, embeddings   |
 | **Full-Text Search**            | [reference/search.md](reference/search.md)                   | `@searchable`, `movies_search`                     |
 | **Upserting Data**              | [reference/operations.md](reference/operations.md)           | `_upsert` mutations                                |
 | **Complex Filters**             | [reference/operations.md](reference/operations.md)           | `_or`, `_and`, `_not`, `eq`, `contains`            |
