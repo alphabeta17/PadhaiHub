@@ -1,15 +1,16 @@
-import Header from './Header.jsx'
-import Footer from './Footer.jsx'
-import Login from './Login.jsx'
-function App() {
+import Header from "./Header.jsx";
+import Footer from "./Footer.jsx";
+import Login from "./Login.jsx";
 
-  return (
-    <>
-   <Header/>
-   <Login/>
-   <Footer/>
-   </>
-  );
+function App() {
+  return(
+  <>
+  <Header/>
+  <Login/>
+  <Footer/>
+
+  </>
+);
 
 }
 
