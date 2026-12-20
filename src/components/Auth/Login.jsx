@@ -97,24 +97,24 @@ const Login = () => {
           <div className="grid grid-cols-2 gap-5 pb-5">
             <button
               type="button"
-              className="flex h-11 items-center justify-center rounded-2xl border border-[#777064]/25 bg-white text-base font-medium text-[#191919] shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#ED4015]/50 hover:shadow-md active:translate-y-0 relative overflow-hidden"
+              className="flex h-11 items-center justify-center rounded-2xl border border-[#777064]/25 bg-white text-base font-medium text-[#191919] shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#ED4015]/50 hover:shadow-md active:translate-y-0 relative overflow-hidden opacity-60 active:opacity-100"
             >
               <span>
-                <img src={googleGradient} className=' absolute
-                 w-full h-full object-cover scale-120 inset-0 opacity-30'></img>
+                {/* <img src={googleGradient} className=' absolute
+                 w-full h-full object-cover scale-120 inset-0 opacity-30'></img>*/}
 
-                <img src={googleLogo} className='h-8 object-contain relative'></img>
+                <img src={googleLogo} className='h-8 object-contain relative '></img>
 
               </span>
             </button>
 
             <button
               type="button"
-              className="flex h-11 items-center justify-center gap-2 rounded-2xl border border-[#777064]/25 bg-white px-4 text-base font-medium text-[#191919] shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#ED4015]/50 hover:shadow-md active:translate-y-0 overflow-hidden"
+              className="flex h-11 items-center justify-center gap-2 rounded-2xl border border-[#777064]/25 bg-white px-4 text-base font-medium text-[#191919] shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#ED4015]/50 hover:shadow-md active:translate-y-0 overflow-hidden opacity-70 active:opacity-100"
             >
               <span >
 
-                <img src={githubLogo} className='h-20 object-contain relative'></img>
+                <img src={githubLogo} className='h-12 object-contain relative '></img>
               </span>
             </button>
           </div>
