@@ -16,7 +16,7 @@ const Login = () => {
           />
         </div>
 
-        <form className="flex w-full max-w-md flex-col  mt-50 2xl:mt-80">
+        <form className="flex w-full max-w-md flex-col  mt-45 2xl:mt-70">
           <h1 className="text-4xl font-bold text-[#ED4015]">Welcome Back!</h1>
           <div className="flex w-full flex-col text-lg  text-left gap-1">
             <label htmlFor="username" className="text-black text-lg pt-8">
@@ -120,7 +120,7 @@ const Login = () => {
           </div>
 
 
-          <button type="button" className="opacity-70 m-5 hover:-translate-y-1 transition-all active:text-[#ED4015] active:opacity-100 active:text-[+15px] ">
+          <button type="button" className="opacity-60 m-3 hover:-translate-y-1 transition-all active:text-[#ED4015] active:opacity-100 active:text-[+15px] ">
             <span>New to PadhaiHub? </span>
             Create an account
           </button>
