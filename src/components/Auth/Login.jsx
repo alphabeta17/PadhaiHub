@@ -1,6 +1,8 @@
-
 import horizontalprimary1200 from "../../assets/PadhaiHub-brand-kit/png/horizontal-primary-1200.png";
 import { ArrowRight } from "lucide-react";
+import googleLogo from "/Images/googleImage.svg";
+import googleGradient from "/Images/googleGradient.jpg"
+import githubLogo from "/Images/githubLogo.png"
 
 const Login = () => {
   return (
@@ -92,16 +94,29 @@ const Login = () => {
             <div className="h-px flex-1 bg-[#777064]/30" />
           </div>
 
-          <div className="grid grid-cols-2 gap-3">
+          <div className="grid grid-cols-2 gap-5">
             <button
               type="button"
-              className="flex h-11 items-center justify-center gap-2 rounded-2xl border border-[#777064]/25 bg-white px-4 text-base font-medium text-[#191919] shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-[#ED4015]/50 hover:shadow-md active:translate-y-0"
+              className="flex h-11 items-center justify-center rounded-2xl border border-[#777064]/25 bg-white text-base font-medium text-[#191919] shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#ED4015]/50 hover:shadow-md active:translate-y-0 relative overflow-hidden"
             >
-              Google
-            </button>
-            <span id='googleIcon'>
+              <span>
+                <img src={googleGradient} className=' absolute
+                 w-full h-full object-cover scale-120 inset-0 opacity-30'></img>
 
-            </span>
+                <img src={googleLogo} className='h-8 object-contain relative'></img>
+
+              </span>
+            </button>
+
+            <button
+              type="button"
+              className="flex h-11 items-center justify-center gap-2 rounded-2xl border border-[#777064]/25 bg-white px-4 text-base font-medium text-[#191919] shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#ED4015]/50 hover:shadow-md active:translate-y-0 overflow-hidden"
+            >
+              <span >
+
+                <img src={githubLogo} className='h-20 object-contain relative'></img>
+              </span>
+            </button>
           </div>
         </form>
       </section>
