@@ -1,14 +1,21 @@
 import Login from './components/Auth/Login.jsx'
 import './App.css'
-import AuthVideo from './components/Auth/AuthVideo.jsx'
+
+import Signup from './components/Auth/Signup.jsx'
+import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 function App() {
 
 
   return (
     <>
-      <Login />
-      <AuthVideo />
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Login />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/signup" element={<Signup />} />
+        </Routes>
+      </BrowserRouter>
     </>
   )
 }

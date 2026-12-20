@@ -1,12 +1,16 @@
 import horizontalprimary1200 from "../../assets/PadhaiHub-brand-kit/png/horizontal-primary-1200.png";
 import { ArrowRight } from "lucide-react";
 import googleLogo from "/Images/googleImage.svg";
-import googleGradient from "/Images/googleGradient.jpg"
-import githubLogo from "/Images/githubLogo.png"
-
+// import googleGradient from "/Images/googleGradient.jpg"
+import githubLogo from "/Images/githubLogo.png";
+import { Link } from "react-router-dom"
+import AuthVideo from './AuthVideo.jsx'
 const Login = () => {
   return (
+
     <>
+      <AuthVideo />
+
       <section className="relative min-h-screen w-full sm:w-1/2 flex justify-center bg-[#FFF8E8] px-6 sm:px-12 md:text-sm ">
         <div className="absolute left-1/2 sm:left-40 top-20 -translate-x-1/2 ">
           <img
@@ -103,8 +107,10 @@ const Login = () => {
                 {/* <img src={googleGradient} className=' absolute
                  w-full h-full object-cover scale-120 inset-0 opacity-30'></img>*/}
 
-                <img src={googleLogo} className='h-8 object-contain relative '></img>
-
+                <img
+                  src={googleLogo}
+                  className="h-8 object-contain relative "
+                ></img>
               </span>
             </button>
 
@@ -112,18 +118,24 @@ const Login = () => {
               type="button"
               className="flex h-11 items-center justify-center gap-2 rounded-2xl border border-[#777064]/25 bg-white px-4 text-base font-medium text-[#191919] shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#ED4015]/50 hover:shadow-md active:translate-y-0 overflow-hidden opacity-70 hover:opacity-100"
             >
-              <span >
-
-                <img src={githubLogo} className='h-12 object-contain relative '></img>
+              <span>
+                <img
+                  src={githubLogo}
+                  className="h-12 object-contain relative "
+                ></img>
               </span>
             </button>
           </div>
 
-
-          <button type="button" className="opacity-60 m-3 hover:-translate-y-1 transition-all active:text-[#ED4015] active:opacity-100 active:text-[+15px] ">
-            <span>New to PadhaiHub? </span>
-            Create an account
-          </button>
+          <Link to="/signup">
+            <button
+              type="button"
+              className="opacity-60 m-3 hover:-translate-y-1 transition-all active:text-[#ED4015] active:opacity-100 active:text-[+15px] "
+            >
+              <span>New to PadhaiHub? </span>
+              Create an account
+            </button>
+          </Link>
         </form>
       </section>
     </>
