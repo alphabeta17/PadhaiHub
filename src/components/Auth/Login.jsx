@@ -48,7 +48,7 @@ const Login = () => {
               transition-colors duration-200"
             />
           </div>
-          <div className="form-meta-row flex w-full flex-row justify-between items-center pt-4 pl-4 pb-20">
+          <div className="form-meta-row flex w-full flex-row justify-between items-center pt-4 pl-4 pb-2">
             <div className="remember-row">
               <input
                 type="checkbox"
@@ -75,7 +75,7 @@ const Login = () => {
 
           <button
             type="button"
-            className="h-10 relative group flex w-full  items-center justify-center text-2xl bg-[#ED4015] rounded-2xl px-5 py-1 text-[#FFF8E8] overflow-hidden
+            className="h-10 relative group flex w-full  items-center justify-center text-2xl bg-[#ED4015] rounded-2xl px-5 text-[#FFF8E8] overflow-hidden
             "
           >
             <span className="absolute flex items-center justify-center inset-0 w-full text-center transition-transform duration-500 group-hover:-translate-x-full">
@@ -94,7 +94,7 @@ const Login = () => {
             <div className="h-px flex-1 bg-[#777064]/30" />
           </div>
 
-          <div className="grid grid-cols-2 gap-5">
+          <div className="grid grid-cols-2 gap-5 pb-5">
             <button
               type="button"
               className="flex h-11 items-center justify-center rounded-2xl border border-[#777064]/25 bg-white text-base font-medium text-[#191919] shadow-xs transition-all duration-200 hover:-translate-y-1 hover:border-[#ED4015]/50 hover:shadow-md active:translate-y-0 relative overflow-hidden"
@@ -118,6 +118,12 @@ const Login = () => {
               </span>
             </button>
           </div>
+
+
+          <button type="button" className="opacity-70 m-5 hover:-translate-y-1 transition-all active:text-[#ED4015] active:opacity-100 active:text-[+15px] ">
+            <span>New to PadhaiHub? </span>
+            Create an account
+          </button>
         </form>
       </section>
     </>
