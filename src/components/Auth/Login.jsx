@@ -61,7 +61,7 @@ const Login = () => {
                 type="button"
                 className="text-[#e66c4e] hover:-translate-y-0.5 hover:text-[#f14b21]
                 transition-all
-                active:-translate-y-[0.5]
+                active:translate-y-[-0.5]
                 reduce:hover:transform-none
                 hover:border: p-1
                 hover:shadow-md rounded-xl"
