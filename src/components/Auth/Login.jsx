@@ -21,9 +21,9 @@ const Login = () => {
         </div>
 
         <form className="flex w-full max-w-md flex-col  mt-45 2xl:mt-70">
-          <h1 className="text-4xl font-bold text-[#ED4015]">Welcome Back!</h1>
-          <div className="flex w-full flex-col text-lg  text-left gap-1">
-            <label htmlFor="username" className="text-black text-lg pt-8">
+          <h1 className="text-3xl font-bold text-[#ED4015]  font-sans">Welcome Back!</h1>
+          <div className="flex w-full flex-col text-left gap-1">
+            <label htmlFor="username" className="text-black  pt-8">
               E-mail or Username
             </label>
             <input
@@ -31,14 +31,13 @@ const Login = () => {
               type="email"
               placeholder="Enter your E-mail or Username"
               className="h-11 w-full rounded-lg border border-transparent  bg-white px-3 text-[#191919] placeholder:text-[#777064] placeholder:italic
-              placeholder:font-light outline-none focus:border-[#ED4015] focus:ring-2
-              focus:ring-[#ED4015]/20
+              placeholder:font-light outline-none focus:border-[#ED4015] focus:ring-2 focus:ring-[#ED4015]/20
               transition-colors duration-200"
             />
           </div>
 
-          <div className="flex w-full flex-col text-lg  text-left pt-8  gap-1">
-            <label htmlFor="password" className="text-black text-lg">
+          <div className="flex w-full flex-col   text-left pt-8  gap-1">
+            <label htmlFor="password" className="text-black ">
               Password
             </label>
             <input
@@ -52,7 +51,7 @@ const Login = () => {
               transition-colors duration-200"
             />
           </div>
-          <div className="form-meta-row flex w-full flex-row justify-between items-center pt-4 pl-4 pb-2">
+          <div className="form-meta-row flex w-full flex-row justify-between items-center pb-3 text-[12px]">
             <div className="remember-row">
               <input
                 type="checkbox"
@@ -60,7 +59,7 @@ const Login = () => {
                 name="remember"
                 className="mr-2 accent-amber-700"
               />
-              <label htmlFor="remember"> Remember me</label>
+              <label htmlFor="remember">Remember me</label>
             </div>
             <div className="flex flex-col  font-bold text-right">
               <button
@@ -130,7 +129,7 @@ const Login = () => {
           <Link to="/signup">
             <button
               type="button"
-              className="opacity-60 m-3 hover:-translate-y-1 transition-all active:text-[#ED4015] active:opacity-100 active:text-[+15px] "
+              className="opacity-60 m-3 hover:-translate-y-1 transition-all active:text-[#ED4015] active:opacity-100 active:text-[+15px] min-w-full"
             >
               <span>New to PadhaiHub? </span>
               Create an account
