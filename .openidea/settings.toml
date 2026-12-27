@@ -1,0 +1,2 @@
+[languages.java.maven]
+unlinkedProjects = ["backend_java/maven-tutorial/pom.xml"]
