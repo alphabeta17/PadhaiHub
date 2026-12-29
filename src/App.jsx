@@ -1,7 +1,7 @@
-import Login from './components/Auth/Login.jsx'
+import Login from './pages/auth/Login.jsx'
 import './App.css'
 
-import Signup from './components/Auth/Signup.jsx'
+import Signup from './pages/auth/Signup.jsx'
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 
 function App() {

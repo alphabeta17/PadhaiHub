@@ -4,7 +4,7 @@ import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import googleLogo from "/Images/googleImage.svg";
 // import googleGradient from "/Images/googleGradient.jpg"
 import githubLogo from "/Images/githubLogo.png";
-import AuthVideo from "./AuthVideo.jsx";
+import AuthVideo from "../../components/Auth/AuthVideo.jsx";
 import horizontalprimary1200 from "../../assets/PadhaiHub-brand-kit/png/horizontal-primary-1200.png";
 function Signup() {
 
