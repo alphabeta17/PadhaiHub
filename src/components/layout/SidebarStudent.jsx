@@ -36,7 +36,7 @@ const SidebarStudent = () => {
                         />
                     </div>
 
-                    <button key={item.id} onClick={()=>}></button>
+                    <button key={item.id} onClick={()=>{}}></button>
 
                 </div>
 
